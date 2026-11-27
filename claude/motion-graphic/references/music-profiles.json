@@ -1,0 +1,182 @@
+{
+  "_catatan": "Profil target musik per kategori suasana. Angka awal = hipotesis analisis AI (6 Nov), BUKAN hasil kalibrasi. Kalibrasi dari stem musik video referensi yang suasananya cocok (bukan selera): music_fit.py --calibrate <kategori> ref1 ref2 ... (menimpa rentang kategori itu dan mencatat sumbernya). Fitur: bpm; onset = kepadatan ketukan per detik; centroid = kecerahan (Hz); build = kenaikan loudness terbesar dalam 8 dtk (dB, tanda build/drop); dyn = rentang loudness p10-p90 jendela 1 dtk (dB); mode = major/minor/any; level = LUFS musik di bawah suara; snr_min = selisih minimum suara vs musik di pita 500-4000 Hz pada level itu.",
+  "fokus": {
+    "arti": "tenang, edukatif, menjelaskan, podcast santai",
+    "bpm": [
+      70,
+      100
+    ],
+    "onset": [
+      0.8,
+      3.0
+    ],
+    "centroid": [
+      700,
+      1900
+    ],
+    "build": [
+      0,
+      4
+    ],
+    "dyn": [
+      0,
+      8
+    ],
+    "mode": "any",
+    "level": -25,
+    "snr_min": 12,
+    "query": "calm lofi hip hop beat with soft keys, mellow, focus",
+    "kalibrasi": null
+  },
+  "slowdown": {
+    "arti": "reflektif, emosional, pelan, personal",
+    "bpm": [
+      55,
+      85
+    ],
+    "onset": [
+      0.3,
+      2.0
+    ],
+    "centroid": [
+      500,
+      1600
+    ],
+    "build": [
+      0,
+      5
+    ],
+    "dyn": [
+      0,
+      10
+    ],
+    "mode": "minor",
+    "level": -25,
+    "snr_min": 12,
+    "query": "slow emotional ambient piano, soft and sparse",
+    "kalibrasi": null
+  },
+  "energi": {
+    "arti": "hype, cepat, motivasi, launch",
+    "bpm": [
+      100,
+      140
+    ],
+    "onset": [
+      3.0,
+      8.0
+    ],
+    "centroid": [
+      1700,
+      3800
+    ],
+    "build": [
+      0,
+      15
+    ],
+    "dyn": [
+      0,
+      10
+    ],
+    "mode": "any",
+    "level": -22,
+    "snr_min": 12,
+    "query": "upbeat energetic electronic track with punchy drums",
+    "kalibrasi": {
+      "sumber": "6 video referensi Irfan 6 Nov (guide/referensi), bpm dari mix ±10",
+      "n": 6,
+      "fitur": [
+        "bpm"
+      ]
+    }
+  },
+  "tegang": {
+    "arti": "masalah, ancaman, urgensi, investigasi",
+    "bpm": [
+      85,
+      130
+    ],
+    "onset": [
+      1.5,
+      5.0
+    ],
+    "centroid": [
+      900,
+      2600
+    ],
+    "build": [
+      0,
+      10
+    ],
+    "dyn": [
+      0,
+      12
+    ],
+    "mode": "minor",
+    "level": -24,
+    "snr_min": 12,
+    "query": "tense dark pulsing underscore with ticking",
+    "kalibrasi": null
+  },
+  "hangat": {
+    "arti": "harapan, solusi, penutup, CTA",
+    "bpm": [
+      85,
+      118
+    ],
+    "onset": [
+      1.5,
+      4.0
+    ],
+    "centroid": [
+      1100,
+      2600
+    ],
+    "build": [
+      0,
+      8
+    ],
+    "dyn": [
+      0,
+      10
+    ],
+    "mode": "major",
+    "level": -24,
+    "snr_min": 12,
+    "query": "warm hopeful uplifting acoustic track",
+    "kalibrasi": null
+  },
+  "sinematik-emosional": {
+    "arti": "sinematik-emosional: cerita/kutipan tokoh, orkestra gelap yang membangun, ganti musik per babak (ref 55)",
+    "bpm": [
+      60,
+      140
+    ],
+    "onset": [
+      1.3,
+      4.5
+    ],
+    "centroid": [
+      900,
+      1800
+    ],
+    "build": [
+      0,
+      22
+    ],
+    "dyn": [
+      0,
+      23
+    ],
+    "mode": "minor",
+    "level": -24,
+    "snr_min": 12,
+    "query": "emotional cinematic orchestral strings building, dark minor, trailer underscore",
+    "kalibrasi": {
+      "sumber": "stem musik ref 55 (Refference02cinematic-story, demucs), jendela utuh/0-31/16-46",
+      "n": 1,
+      "catatan": "build, dyn, mode dari ukuran ref 55 (build 19,8, dyn 20,1, minor). bpm & onset & centroid dilebarkan manual: 1 referensi, bpm librosa ambigu setengah tempo (71,8 vs ±123 di kartu 55). Tambah 2 referensi bergaya sama untuk menyempitkan.",
+      "disetujui": "Irfan 15 Nov (jensen-pain-suffering)"
+    }
+  }
+}

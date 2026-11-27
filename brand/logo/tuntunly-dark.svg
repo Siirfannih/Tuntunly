@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none">
+  <!-- Tuntunly Dark Logo (for #141414 charcoal canvas) -->
+  <g transform="translate(4, 6)">
+    <!-- Build hero buddy silhouette -->
+    <path d="M6 34 C6 15, 11 4, 24 4 C37 4, 42 15, 42 34 C42 40, 38 44, 24 44 C10 44, 6 40, 6 34 Z" fill="#E85D2A"/>
+    <!-- Pill eyes -->
+    <rect x="17.5" y="18" width="4.2" height="10" rx="2.1" fill="#FEFCF6"/>
+    <rect x="26.3" y="18" width="4.2" height="10" rx="2.1" fill="#FEFCF6"/>
+  </g>
+  <text x="58" y="38" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="30" letter-spacing="-0.8" fill="#FEFCF6">Tuntunly</text>
+</svg>

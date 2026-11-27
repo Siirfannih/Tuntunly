@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Research Mascot (#7EBB3C) · Leaf-wave curious blob -->
+  <path d="M22 76 C22 40, 38 20, 62 20 C76 20, 86 12, 92 14 C94 22, 90 30, 95 36 C101 44, 102 60, 102 76 C102 98, 90 106, 60 106 C30 106, 22 98, 22 76 Z" fill="#7EBB3C"/>
+  <!-- Eyes -->
+  <circle cx="48" cy="57" r="5.5" fill="#141414"/>
+  <circle cx="72" cy="57" r="5.5" fill="#141414"/>
+  <!-- Curious smirk -->
+  <path d="M53 75 Q61 81 70 74" stroke="#141414" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+</svg>

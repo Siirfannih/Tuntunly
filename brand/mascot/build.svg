@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Build Mascot (#E85D2A) · Hero rounded arch buddy -->
+  <path d="M18 76 C18 34, 30 16, 60 16 C90 16, 102 34, 102 76 C102 98, 90 106, 60 106 C30 106, 18 98, 18 76 Z" fill="#E85D2A"/>
+  <!-- Expressive eyes -->
+  <rect x="44" y="48" width="8.5" height="19" rx="4.25" fill="#141414"/>
+  <rect x="67.5" y="48" width="8.5" height="19" rx="4.25" fill="#141414"/>
+  <!-- Confident smile -->
+  <path d="M50 78 Q60 86 70 78" stroke="#141414" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+</svg>

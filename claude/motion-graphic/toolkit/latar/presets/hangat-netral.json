@@ -1,0 +1,43 @@
+{
+  "komponen": "lightwave",
+  "catatan": "Netral hangat: dasar cokelat-abu gelap, core hangat berpusat di luar kiri bawah, ambient hangat miring melintasi tengah.",
+  "params": {
+    "colors": [
+      "#110D0B",
+      "#2A201B",
+      "#8A6246"
+    ],
+    "mode": "dark",
+    "core": {
+      "x": -0.15,
+      "y": 0.95,
+      "radius": 1.0,
+      "ratio": 0.6,
+      "intensity": 0.6
+    },
+    "ambient": {
+      "x": 0.35,
+      "y": 0.6,
+      "width": 1.5,
+      "ratio": 0.6,
+      "angle": -20,
+      "intensity": 0.4
+    },
+    "waveSpeed": 0.8,
+    "drift": 1,
+    "grain": 0.015,
+    "intensity": 1,
+    "saturation": 1
+  },
+  "varian": {
+    "dark": {},
+    "light": {
+      "colors": [
+        "#FBF8F3",
+        "#F7F1E8",
+        "#EE9440"
+      ],
+      "mode": "light"
+    }
+  }
+}

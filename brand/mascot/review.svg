@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Review Mascot (#141414) · Crisp squircle inspector buddy -->
+  <path d="M20 62 C20 26, 28 18, 60 18 C92 18, 100 26, 100 62 C100 98, 92 106, 60 106 C28 106, 20 98, 20 62 Z" fill="#141414"/>
+  <!-- Eyes -->
+  <rect x="44" y="48" width="8.5" height="18" rx="4.25" fill="#FEFCF6"/>
+  <rect x="67.5" y="48" width="8.5" height="18" rx="4.25" fill="#FEFCF6"/>
+  <!-- Calm assurance line -->
+  <path d="M51 77 L69 77" stroke="#FEFCF6" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Tiny green check badge -->
+  <circle cx="94" cy="28" r="13" fill="#7EBB3C"/>
+  <path d="M88 28 L92.5 32.5 L100 23.5" stroke="#FEFCF6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
