@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none">
+  <!-- Tuntunly Wordmark Dark (for #0F1110 canvas) -->
+  <!-- 4-step workflow minimal mark: Plan (#FBE246), Research (#F1A748), Build (#DE7DBA), Review (#0CCE4E) -->
+  <rect x="6" y="14" width="10" height="28" rx="5" fill="#FBE246"/>
+  <rect x="20" y="14" width="10" height="28" rx="5" fill="#F1A748"/>
+  <rect x="34" y="14" width="10" height="28" rx="5" fill="#DE7DBA"/>
+  <rect x="48" y="14" width="10" height="28" rx="5" fill="#0CCE4E"/>
+  <text x="72" y="39" font-family="Geist, Inter, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="31" letter-spacing="-1.1" fill="#FBF8E0">Tuntunly</text>
+</svg>

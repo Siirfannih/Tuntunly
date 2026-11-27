@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none">
+  <!-- Tuntunly Wordmark Light (for #EAE6E0 warm light pause canvas) -->
+  <rect x="6" y="14" width="10" height="28" rx="5" fill="#FBE246" stroke="#282427" stroke-width="1.2"/>
+  <rect x="20" y="14" width="10" height="28" rx="5" fill="#F1A748"/>
+  <rect x="34" y="14" width="10" height="28" rx="5" fill="#DE7DBA"/>
+  <rect x="48" y="14" width="10" height="28" rx="5" fill="#0CCE4E"/>
+  <text x="72" y="39" font-family="Geist, Inter, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="31" letter-spacing="-1.1" fill="#282427">Tuntunly</text>
+</svg>

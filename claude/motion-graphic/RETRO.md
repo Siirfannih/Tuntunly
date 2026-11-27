@@ -231,7 +231,7 @@ Perubahan: profil Format A/B dan semua aturan turunan penilaian DOAC dihapus (`f
 Status: diterapkan (Irfan 8 Nov: "Hapus saja aturan lama yang sudah tidak berlaku")
 
 ### 2026-11-08 · Skill utama tidak termuat di mesin kerja
-Gejala: sesi Claude baru di PC server (akun claude2, `~/.claude-2`) tidak mengenal `motion-graphic`, aturan SFX, maupun skill Remotion; Mac memakai salinan 27 Okt (repo Mac tertinggal 134 commit) plus `motion-reel` lama; pustaka akun claude.ai masih memuat `motion-graphic` 25 Okt, `motion-director`, `motion-graphic-playbook`.
+Gejala: sesi Claude baru (config terpisah) tidak mengenal `motion-graphic`, aturan SFX, maupun skill Remotion; Mac memakai salinan 27 Okt (repo Mac tertinggal 134 commit) plus `motion-reel` lama; pustaka akun claude.ai masih memuat `motion-graphic` 25 Okt, `motion-director`, `motion-graphic-playbook`.
 Akar masalah: `tools/sync.sh` menyalin snapshot hanya ke `~/.claude`; PC server pindah ke akun claude2 pada 7 Nov tanpa sinkron ulang; agent hanya membaca skill bila brief menulis path-nya.
 Perubahan: `sync.sh` memasang symlink + skill Remotion resmi + hook SessionStart `git pull`, mendukung `CLAUDE_CONFIG_DIR`, dan memperingatkan skill video lama di pustaka akun. Dijalankan di Mac dan PC server.
 Uji: pertanyaan yang sama ke sesi baru. Sebelum (PC): "tidak ada skill yang mengatur jumlah SFX". Sesudah (PC dan Mac): memuat `motion-graphic`, menyebut aturan 43, `remotion-*` tersedia. Sisa: duplikat di pustaka akun claude.ai harus dibereskan Irfan dari Settings.
@@ -245,7 +245,7 @@ Uji: `board.py` pada templat: tanpa panel → FAIL; kerangka tersisa → FAIL; t
 Status: diterapkan (Irfan 8 Nov: "turunkan jadi skill storyboard ke repo")
 
 ### 2026-11-08 · Uji C: audit V5 dengan skill 15c04a0
-Sesi baru di PC server dengan skill-development 15c04a0 mengaudit 3 klip V5. Skor 24 (sebelumnya terbaik 11; tanpa skill 3; skill 7 Nov 0). Lulus kriteria: audio di 3 temuan teratas, track sama tertangkap dengan bukti terukur, satu-satunya dari 8 kondisi. Rincian: `archive/riwayat/evals/motion-graphic/2026-11-08-audit-v5.md`.
+Sesi baru dengan skill-development 15c04a0 mengaudit 3 klip V5. Skor 24 (sebelumnya terbaik 11; tanpa skill 3; skill 7 Nov 0). Lulus kriteria: audio di 3 temuan teratas, track sama tertangkap dengan bukti terukur, satu-satunya dari 8 kondisi. Rincian: `archive/riwayat/evals/motion-graphic/2026-11-08-audit-v5.md`.
 Sisa: label genre earshot masih dijadikan bukti (funk pada track piano yang sama); SFX jarang hanya di urutan 7 "sedang" walau aturan 43 gerbang keras; musik datar per babak tidak disebut. Usulan di PENDING.
 Status: diterapkan sebagai hasil uji; perbaikan sisa menunggu Irfan
 
